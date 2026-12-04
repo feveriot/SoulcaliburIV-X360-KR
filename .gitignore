@@ -1,0 +1,5 @@
+release/
+*.iso
+*.xex
+*.nut
+__pycache__/
