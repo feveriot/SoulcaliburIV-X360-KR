@@ -1,4 +1,4 @@
-# 소울칼리버 IV (Xbox 360) 한글 패치 v0.1
+# 소울칼리버 IV (Xbox 360) 한글 패치 v0.2
 
 Soulcalibur IV (World) Xbox 360판용 비공식 한국어 패치입니다.
 
@@ -8,13 +8,16 @@ Soulcalibur IV (World) Xbox 360판용 비공식 한국어 패치입니다.
 | 원본 | `Soulcalibur IV (World) (En,Ja,Fr,De,Es,It).iso` |
 | 크기 | 7,835,492,352 바이트 |
 | SHA-1 | `24332c341809e9866444d053ae14a9146488e91f` |
-| 패치 후 SHA-1 | `a28108243f3dda2a5a638a8605dc831bb02a9717` |
+| 패치 후 SHA-1 | `ca97101818094e367a5c97ffe170d7ed17b2186f` |
 
 ## 적용 방법
 xdelta3 / xdelta UI / DeltaPatcher 중 하나로 적용합니다.
 ```
-xdelta3 -d -s "Soulcalibur IV (World) (En,Ja,Fr,De,Es,It).iso" SoulcaliburIV_X360_KR_v0.1.xdelta SC4_KR.iso
+xdelta3 -d -s "Soulcalibur IV (World) (En,Ja,Fr,De,Es,It).iso" SoulcaliburIV_X360_KR_v0.2.xdelta SC4_KR.iso
 ```
+
+## v0.2 변경
+- v0.1 패치 결과물에 복사 오류로 0으로 채워진 구간 2곳(크리에이션 모델 일부, 무비 파일 일부)이 있었습니다. v0.2에서 원본 데이터로 복구했습니다. v0.1 사용자는 원본 ISO에 v0.2를 새로 적용해 주세요.
 
 ## 내용
 - 메뉴·시스템 메시지·스토리·뮤지엄·자막·크리에이션 텍스트 한국어화 (기술명은 영문 유지)
